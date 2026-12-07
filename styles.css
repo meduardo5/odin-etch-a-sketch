@@ -1,0 +1,50 @@
+/* 1. Use a more intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Improve typography and line-height */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. Make media responsive by default */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 5. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 6. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    width: 480px;
+}
+
+.pixels{
+    width: 25px;
+    height: 25px;
+    border: 0.25px,solid, black;
+    flex: 0 0 6.25%;
+    aspect-ratio: 1 / 1;
+    box-sizing: border-box;
+}
+
+.active {
+    background-color: black;
+}
